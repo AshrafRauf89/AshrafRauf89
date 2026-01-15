@@ -1,16 +1,46 @@
-## Hi there 👋
+# 👋 Hi, I'm Ashraf Rauf
 
-<!--
-**AshrafRauf89/AshrafRauf89** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Automation Engineer | n8n Specialist | RAG Systems | Python & API Integrator**
 
-Here are some ideas to get you started:
+I build intelligent automation systems that help businesses save time, increase revenue, and scale operations using AI, n8n, and modern APIs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧠 What I Do
+
+🤖 Build AI agents (chat, WhatsApp, voice, and multimodal)  
+🔄 Automate business workflows with n8n  
+📚 Design RAG systems using embeddings and vector databases  
+🧩 Integrate APIs (OpenAI, Google, WhatsApp, CRM, SaaS tools)  
+🐍 Develop Python automation and backend services  
+
+---
+
+## 🚀 Core Skills
+
+- **AI & LLMs**: OpenAI, GPT, prompt & context engineering  
+- **Automation**: n8n, Zapier-style workflows, webhooks  
+- **RAG**: Pinecone, FAISS, embeddings, document pipelines  
+- **Messaging**: WhatsApp, Telegram, Email bots  
+- **Backend**: Python, REST APIs, JSON, OAuth  
+- **Deployment**: Docker, self-hosting, cloud platforms  
+
+---
+
+## 📂 Featured Projects (Coming)
+
+🔹 WhatsApp AI Multi-Agent  
+🔹 RAG Business Chatbot  
+🔹 AI Meeting Scheduler  
+🔹 Lead Generation & CRM Automation  
+
+---
+
+## 📫 Contact
+
+📧 Email: ashrafrauf.icdl@yahoo.com  
+🐙 GitHub: https://github.com/AshrafRauf89  
+
+---
+
+⭐ Follow me to see real-world AI automation systems being built.
